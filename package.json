@@ -1,0 +1,26 @@
+{
+    "name": "@rjs-dev/create",
+    "version": "0.1.1",
+    "description": "Scaffold a new r-js project",
+    "type": "module",
+    "bin": {
+        "create-rjs-dev": "index.js"
+    },
+    "files": [
+        "index.js",
+        "templates"
+    ],
+    "keywords": [
+        "r-js",
+        "rjs-dev",
+        "create",
+        "scaffolding",
+        "starter",
+        "template"
+    ],
+    "license": "MIT",
+    "publishConfig": {
+        "access": "public"
+    },
+    "author": "Sergey Mosin <sergey@srgdev.com> (https://srgdev.com)"
+}

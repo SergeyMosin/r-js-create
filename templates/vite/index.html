@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>r-js app</title>
+    <link rel="stylesheet" href="/css/main.css" />
+    <!-- r-js is initialized in main.js but it could also be done inline -->
+    <script type="module" src="/js/main.js"></script>
+</head>
+
+<body id="app" hidden>
+    <header>
+        <h1>{{header.title}}<em>{{header.subTitle}}</em></h1>
+    </header>
+    <main>
+        <nav class="app-nav">
+            <a f="{{$r.routes=>route}}" href="/{{route}}" data-navigo>{{route}}</a>
+        </nav>
+        <!-- html from /views/*.html files is routed into the div below -->
+        <div view="{{$r.mainView}}" class="inline-left"></div>
+    </main>
+    <!-- component templates -->
+    <embed type="text/rjs" src="/components/index.html" />
+</body>
+
+</html>

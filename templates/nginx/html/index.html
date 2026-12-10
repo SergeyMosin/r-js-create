@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>r-js app</title>
+    <link rel="stylesheet" href="/css/main.css" />
+    <script type="module" src="/js/main.js"></script>
+</head>
+
+<body id="app" hidden>
+    <header>
+        <h1>{{header.title}}<em>{{header.subTitle}}</em></h1>
+    </header>
+    <nav class="app-nav">
+        <a f="{{$r.routes=>route}}" href="#/{{route}}"><i class="icon" style="font-size:1.25rem" aria-hidden="true">{{route}}</i>{{route}}</a>
+    </nav>
+    <!-- html from /views/*.html files is routed into the div below -->
+    <div view="{{$r.mainView}}" class="inline-left"></div>
+    <!-- component templates -->
+    <!--# include file="./components/index.html" -->
+</body>
+
+</html>

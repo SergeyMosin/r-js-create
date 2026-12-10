@@ -1,0 +1,20 @@
+<!-- 
+    While inline scripts or '<script src="..."></script>'  works fine,
+    using ssi includes is preferred and has some advantages:
+        - one less http request
+        - path mapping/aliases are supported, ex: import * as utils from '@/js/utils.js'
+        - relative paths can be used in "view" files
+        - better DX in IDEs vs inline scripts
+-->
+<script type="module"><!--# include virtual="./license.js"  --></script>
+<style>
+    .lic-pre {
+        white-space: pre-wrap;
+        overflow-wrap: break-word;
+        max-width: 52rem;
+    }
+</style>
+<h3 if="{{loading}}">Fetching License. Please Wait.</h3>
+<pre class="lic-pre" else>
+{{license}}
+</pre>

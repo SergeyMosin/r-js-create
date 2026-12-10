@@ -1,0 +1,44 @@
+@import "fonts/material-symbols.css";
+
+body {
+    text-align: center;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+h1>em {
+    opacity: 0.5;
+    font-size: 1rem;
+    display: block;
+    font-weight: normal;
+}
+
+.app-nav {
+    display: block;
+    margin-top: 1rem;
+    padding: 0 0 1rem;
+    border-bottom: 1px solid #aaa;
+}
+
+.app-nav a {
+    display: inline-flex;
+    margin: 0 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    align-items: start;
+    text-decoration: none;
+}
+
+.inline-left {
+    display: inline-block;
+    text-align: left;
+    padding: 1rem;
+}
+
+.button-center {
+    display: block;
+    margin: 0 auto;
+}

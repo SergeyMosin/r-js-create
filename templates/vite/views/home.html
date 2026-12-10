@@ -1,0 +1,65 @@
+<script>
+    // @ts-check
+
+    // NOTICE: Most IDEs have limited support for autocomplete and
+    // other type-related code assistance inside inline scripts in HTML files.
+    // It should be fine for small scripts or lifecycle hooks,
+    // but for better DX in larger files, use external JS files.modules.
+
+    /**
+     * @typedef {Object} HomeViewState
+     * @property {import('../js/main.js').AppState['header']} header
+     * @property {string[]} features
+     * @property {string[]} moreFeatures
+     */
+    /**
+    * @param {HomeViewState} state
+    */
+    function create(state) {
+        state.features = [
+            'Build step is optional.',
+            'HTML is the API.',
+            'State is the source of truth.',
+            'If you know HTML and JavaScript, you already know r-js.',
+            'No dependencies',
+        ]
+        state.moreFeatures = [
+            'Form input bindings',
+            'Conditional rendering',
+            'List rendering (with auto slicing)',
+            'Lightweight components',
+            'Read-only and two-way props bindings',
+            'Shadow DOM support for components',
+            'Error boundaries',
+            'Dynamic views',
+            'Singleton (reusable) components',
+            'Component (and element) lifecycle hooks',
+            'SSR friendly hydration',
+            'Router-agnostic',
+        ]
+    }
+    function kill() {
+        console.log('unloading home.html')
+    }
+</script>
+
+<r-input-text pr:label="Change Title (view state demo)"
+              p:model="{{header.title}}"
+              style="display:block; text-align: center;"></r-input-text>
+<br>
+
+<strong>r-js is a state-first, no-build, standards-based JavaScript mini framework.</strong>
+
+<r-list pr:items="{{features}}"
+        pr:start="{{moreFeatures.length?features.length-5:0}}"></r-list>
+
+<button if="{{moreFeatures.length}}"
+        on:click="{{features.push(moreFeatures.shift())}}"
+        class="button-center">
+    Tell Me More
+</button>
+<button else
+        on:click="{{features.sort()}}"
+        class="button-center">
+    Sort Features
+</button>

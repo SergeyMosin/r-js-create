@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "checkJs": true,
+        "allowJs": true,
+        "paths": {
+            "@/*": [
+                "./html/*"
+            ]
+        },
+        "noImplicitAny": false,
+        "moduleResolution": "bundler"
+    }
+}

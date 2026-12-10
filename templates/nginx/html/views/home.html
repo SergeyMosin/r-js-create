@@ -1,0 +1,30 @@
+<!-- 
+    While inline scripts or '<script src="..."></script>'  works fine,
+    using ssi includes is preferred and has some advantages:
+        - one less http request
+        - path mapping/aliases are supported, ex: import * as utils from '@/js/utils.js'
+        - relative paths can be used in "view" files
+        - better DX in IDEs vs inline scripts
+-->
+<script><!--# include file="./home.js" --></script>
+
+<r-input-text pr:label="Change Title (view state demo)"
+              p:model="{{header.title}}"
+              style="display:block; text-align: center;"></r-input-text>
+<br>
+
+<strong>r-js is a state-first, no-build, standards-based JavaScript mini framework.</strong>
+
+<r-list pr:items="{{features}}"
+        pr:start="{{moreFeatures.length?features.length-5:0}}"></r-list>
+
+<button if="{{moreFeatures.length}}"
+        on:click="{{features.push(moreFeatures.shift())}}"
+        class="button-center">
+    Tell Me More
+</button>
+<button else
+        on:click="{{features.sort()}}"
+        class="button-center">
+    Sort Features
+</button>

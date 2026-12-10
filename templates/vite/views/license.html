@@ -1,0 +1,17 @@
+<!-- 
+    External scripts are supported in both views and components.
+    The type="module" attribute is required, and lifecycle hooks must be exported.
+    The script is inlined in the final bundle during the Vite build.
+-->
+<script type="module" src="./license.js"></script>
+<style>
+    .lic-pre {
+        white-space: pre-wrap;
+        overflow-wrap: break-word;
+        max-width: 52rem;
+    }
+</style>
+<h3 if="{{loading}}">Fetching License. Please Wait.</h3>
+<pre class="lic-pre" else>
+{{license}}
+</pre>

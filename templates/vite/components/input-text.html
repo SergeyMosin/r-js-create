@@ -1,0 +1,17 @@
+<template id="input-text"
+          wrap="label"
+          style="display: inline-block;"
+          pr:label="label">
+    <script type="module" src="./input-text.js"></script>
+    <style>
+        .input-text-label {
+            font-size: .85rem;
+            color: #111;
+            display: block;
+            margin-bottom: .125rem;
+        }
+    </style>
+    <span class="input-text-label">{{label}}</span>
+    <!-- The default value for the {{align}} prop is added inside the create hook. -->
+    <input type="text" style="text-align: {{align}}" model="{{model}}" />
+</template>
