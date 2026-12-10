@@ -112,7 +112,7 @@ async function main() {
 
             console.log(`Fetching files...`);
 
-            const baseUrl = 'https://raw.githubusercontent.com/SergeyMosin/r-js/master/dist'
+            const baseUrl = 'https://raw.githubusercontent.com/SergeyMosin/r-js/v0.14.1/dist'
 
             const fd = [{
                 fileName: 'r.alt.min.mjs',
