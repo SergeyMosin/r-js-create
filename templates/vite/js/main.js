@@ -1,4 +1,4 @@
-import R from "@rjs-dev/core/alt";
+import R from "@rjs-dev/core";
 import Navigo from 'navigo';
 import { fetchView } from "./utils";
 

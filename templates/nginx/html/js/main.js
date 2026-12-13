@@ -1,4 +1,4 @@
-import R from './r.alt.min.mjs'
+import R from './r.min.mjs'
 import * as utils from './utils.js'
 
 const appState = {
