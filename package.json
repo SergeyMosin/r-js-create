@@ -1,6 +1,6 @@
 {
     "name": "@rjs-dev/create",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Scaffold a new r-js project",
     "type": "module",
     "bin": {
@@ -16,7 +16,9 @@
         "create",
         "scaffolding",
         "starter",
-        "template"
+        "template",
+        "vite",
+        "nginx"
     ],
     "license": "MIT",
     "publishConfig": {
