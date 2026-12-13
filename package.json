@@ -1,6 +1,6 @@
 {
     "name": "@rjs-dev/create",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "description": "Scaffold a new r-js project",
     "type": "module",
     "bin": {
