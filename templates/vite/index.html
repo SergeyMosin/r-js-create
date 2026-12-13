@@ -16,7 +16,7 @@
     </header>
     <main>
         <nav class="app-nav">
-            <a f="{{$r.routes=>route}}" href="/{{route}}" data-navigo>{{route}}</a>
+            <a each="{{$r.routes=>route}}" href="/{{route}}" data-navigo>{{route}}</a>
         </nav>
         <!-- html from /views/*.html files is routed into the div below -->
         <div view="{{$r.mainView}}" class="inline-left"></div>
