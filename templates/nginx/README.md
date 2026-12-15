@@ -16,3 +16,8 @@ Stop all services
 ```bash
 docker compose --profile "*" down
 ```
+
+Update r-js
+```bash
+curl -fsSL "https://raw.githubusercontent.com/SergeyMosin/r-js/master/dist/r.min.mjs" -o "html/js/r.min.mjs" && echo "$fileName fetch OK" || echo "$fileName fetch FAILED" >&2
+```
