@@ -11,7 +11,7 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
-    "@rjs-dev/core": ">=0.15.0",
+    "@rjs-dev/core": ">=0.16.0",
     "navigo": "^8.11.1"
   }
 }
